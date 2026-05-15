@@ -24,3 +24,11 @@ ENV/
 
 # FastAPI specific
 fastapi
+__pycache__
+core/__pycache__
+controller/__pycache__
+models/__pycache__
+routes/__pycache__
+schemas/__pycache__
+config.bat
+node_modules

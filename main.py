@@ -6,6 +6,8 @@ import models
 
 from routes.user_routes import router as user_routes
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 Base.metadata.create_all(bind=engine)
